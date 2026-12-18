@@ -3,7 +3,7 @@
     <TargetFrameworks>net8.0;net9.0;net10.0</TargetFrameworks>
     <AssemblyName>StangaNetLib.EncryptedStorage</AssemblyName>
     <RootNamespace>StangaNetLib.EncryptedStorage</RootNamespace>
-    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
     <Description>Encrypted-at-rest blob storage for self-hosted apps: composes StangaNetLib.Storage (Local) with StangaNetLib.Cryptography (SNEN AES-GCM envelopes). No network egress required.</Description>
     <PackageTags>encrypted;storage;aes-gcm;snen;blob;stanganet</PackageTags>
   </PropertyGroup>

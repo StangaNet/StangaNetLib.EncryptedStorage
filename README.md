@@ -1,7 +1,7 @@
 # StangaNetLib.EncryptedStorage
 
 [![.NET CI](https://github.com/StangaNet/StangaNetLib.EncryptedStorage/actions/workflows/main.yml/badge.svg)](https://github.com/StangaNet/StangaNetLib.EncryptedStorage/actions/workflows/main.yml)
-![NuGet](https://img.shields.io/badge/nuget-1.0.0-blue)
+![NuGet](https://img.shields.io/badge/nuget-1.0.1-blue)
 ![.NET](https://img.shields.io/badge/.NET-8.0%20%7C%209.0%20%7C%2010.0-512BD4)
 
 Encrypted-at-rest blob storage for self-hosted apps. Composes [`StangaNetLib.Storage`](https://github.com/StangaNet/StangaNetLib.Storage) (Local) with [`StangaNetLib.Cryptography`](https://github.com/StangaNet/StangaNetLib.Cryptography) (**SNEN** AES-GCM envelopes). No outbound network is required.
@@ -9,7 +9,7 @@ Encrypted-at-rest blob storage for self-hosted apps. Composes [`StangaNetLib.Sto
 ## Installation
 
 ```xml
-<PackageReference Include="StangaNetLib.EncryptedStorage" Version="1.0.0" />
+<PackageReference Include="StangaNetLib.EncryptedStorage" Version="1.0.1" />
 ```
 
 ## Envelope format
