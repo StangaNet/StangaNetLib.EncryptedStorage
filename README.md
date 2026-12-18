@@ -2,7 +2,7 @@
 
 [![.NET CI](https://github.com/StangaNet/StangaNetLib.EncryptedStorage/actions/workflows/main.yml/badge.svg)](https://github.com/StangaNet/StangaNetLib.EncryptedStorage/actions/workflows/main.yml)
 ![NuGet](https://img.shields.io/badge/nuget-1.0.1-blue)
-![.NET](https://img.shields.io/badge/.NET-8.0%20%7C%209.0%20%7C%2010.0-512BD4)
+![.NET](https://img.shields.io/badge/.NET-10.0%20%7C%2011.0-512BD4)
 
 Encrypted-at-rest blob storage for self-hosted apps. Composes [`StangaNetLib.Storage`](https://github.com/StangaNet/StangaNetLib.Storage) (Local) with [`StangaNetLib.Cryptography`](https://github.com/StangaNet/StangaNetLib.Cryptography) (**SNEN** AES-GCM envelopes). No outbound network is required.
 
@@ -11,6 +11,15 @@ Encrypted-at-rest blob storage for self-hosted apps. Composes [`StangaNetLib.Sto
 ```xml
 <PackageReference Include="StangaNetLib.EncryptedStorage" Version="1.0.1" />
 ```
+
+## Supported frameworks
+
+| Package version | Target frameworks | Status |
+|---|---|---|
+| 2.x | `net10.0`, `net11.0` | Active |
+| 1.x (last: 1.0.1) | `net8.0`, `net9.0`, `net10.0` | Deprecated — no further updates, including security fixes |
+
+.NET 8 and .NET 9 reached end of support on November 10, 2026. Projects that still target them can keep using `StangaNetLib.EncryptedStorage` 1.0.1; every new release targets .NET 10 and .NET 11 only.
 
 ## Envelope format
 
